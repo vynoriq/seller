@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vynoriq-seller"
+version = "0.1.0"
+description = "Free, open-source Amazon seller dashboard: sales, stock, profit, product research and safe price changes. Runs on your own computer with Amazon's official SP-API."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Vynoriq" }]
+keywords = ["amazon", "seller", "sp-api", "fba", "helium 10 alternative", "jungle scout alternative", "product research", "ecommerce"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+  "Environment :: Web Environment",
+  "Topic :: Office/Business :: Financial",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://vynoriq.com/tools/"
+Source = "https://github.com/vynoriq/vynoriq-seller"
+
+[project.scripts]
+vynoriq-seller = "vynoriq_seller.__main__:main"
+
+[tool.setuptools]
+packages = ["vynoriq_seller"]
+
+[tool.setuptools.package-data]
+vynoriq_seller = ["web/*", "web/assets/*"]

@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.venv/
+web-src/node_modules/
+# never commit personal data
+secrets.json
+snapshot.json
+settings.json
+approvals.json
