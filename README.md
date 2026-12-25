@@ -1,5 +1,7 @@
 # Vynoriq Seller
 
+> 🌐 **More free tools and Windows software at [vynoriq.com](https://vynoriq.com)**: [Free tools](https://vynoriq.com/tools/) · [Toolbox](https://vynoriq.com/tools/all/) · [Software](https://vynoriq.com/software/)
+
 **A free, open-source dashboard for Amazon sellers that runs on your own computer.**
 Sales, stock, profit per product, product research and safe price changes, using Amazon's official Selling Partner API.
 A free alternative to paid seller tools such as Helium 10 and Jungle Scout for the everyday jobs: knowing what sold, what is running out, what you really earn, and what to sell next.
@@ -102,3 +104,11 @@ tests/          unit tests
 ## Licence
 
 MIT. Made by [Vynoriq](https://vynoriq.com). Not affiliated with or endorsed by Amazon. "Amazon", "Seller Central" and "Fulfillment by Amazon" are trademarks of Amazon.com, Inc. or its affiliates. Helium 10 and Jungle Scout are trademarks of their owners and are mentioned only for comparison.
+
+## More from Vynoriq
+
+🌐 **Visit [vynoriq.com](https://vynoriq.com)** for more free tools and software, all free to start and with no sign-up:
+
+- **[Free browser tools](https://vynoriq.com/tools/)**: PDF, images, video, Urdu, construction calculators. Everything runs in your browser and nothing is uploaded.
+- **[Toolbox](https://vynoriq.com/tools/all/)**: hundreds of small tools in one place.
+- **[Windows software](https://vynoriq.com/software/)**: Planner Pro, Commercial, DocControl, ShowMe, Dub, Enhance and more.
