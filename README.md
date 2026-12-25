@@ -2,6 +2,13 @@
 
 > 🌐 **More free tools and Windows software at [vynoriq.com](https://vynoriq.com)**: [Free tools](https://vynoriq.com/tools/) · [Toolbox](https://vynoriq.com/tools/all/) · [Software](https://vynoriq.com/software/)
 
+## In short
+
+- **What it does:** An Amazon seller dashboard that runs on your own computer: sales, stock, profit per product, product research and price changes you approve, through the official SP-API.
+- **Why use it:** See your real profit and stock in one place without a paid seller tool. Your keys and data stay on your machine.
+- **Price:** Free. More free tools and software at [vynoriq.com](https://vynoriq.com).
+
+
 **A free, open-source dashboard for Amazon sellers that runs on your own computer.**
 Sales, stock, profit per product, product research and safe price changes, using Amazon's official Selling Partner API.
 A free alternative to paid seller tools such as Helium 10 and Jungle Scout for the everyday jobs: knowing what sold, what is running out, what you really earn, and what to sell next.
